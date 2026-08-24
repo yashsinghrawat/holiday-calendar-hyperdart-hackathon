@@ -1,0 +1,62 @@
+{
+  "title": "Holiday Calendar",
+  "description": "Provides public holiday information for a requested country and year. Supports country-based searches such as United States, Canada, United Kingdom, Australia, Germany, and France.",
+  "componentScope": {
+    "supportedIntents": [
+      {
+        "intent": "holiday-search",
+        "description": "Queries requesting public holidays, national holidays, bank holidays, or holiday calendars for a specific country and year.",
+        "example": [
+          "Public holidays in United States 2026",
+          "Holidays in Canada 2026",
+          "United Kingdom holidays 2026",
+          "Public holidays in Australia",
+          "Germany holidays 2026",
+          "France public holidays 2026"
+        ]
+      }
+    ]
+  },
+  "schema": {
+    "type": "object",
+    "description": "Holiday calendar query containing a country and optional year.",
+    "properties": {
+      "type": {
+        "type": "string",
+        "description": "Type of request, such as 'query' for a specific country's holiday calendar."
+      },
+      "filters": {
+        "type": "object",
+        "description": "Filters used to retrieve the requested holiday calendar.",
+        "properties": {
+          "country": {
+            "type": "string",
+            "description": "Country name or ISO country code, such as United States, Canada, United Kingdom, US, CA, or GB."
+          },
+          "year": {
+            "type": "number",
+            "description": "Calendar year for which holidays are requested."
+          }
+        },
+        "additionalProperties": true
+      },
+      "features": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "Requested holiday information such as holiday name, date, holiday type, and national status."
+      },
+      "entities": {
+        "type": "array",
+        "description": "Entities detected in the user's query, including the requested country."
+      }
+    },
+    "required": [
+      "type",
+      "filters",
+      "features",
+      "entities"
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "United States",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "US",
+          "countryName": "United States"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "United States",
+        "relevanceScore": 90,
+        "sourceValue": "US",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in United States 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  },
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "Canada",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "CA",
+          "countryName": "Canada"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "Canada",
+        "relevanceScore": 90,
+        "sourceValue": "CA",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in Canada 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  },
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "United Kingdom",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "GB",
+          "countryName": "United Kingdom"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "United Kingdom",
+        "relevanceScore": 90,
+        "sourceValue": "GB",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in United Kingdom 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  },
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "Australia",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "AU",
+          "countryName": "Australia"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "Australia",
+        "relevanceScore": 90,
+        "sourceValue": "AU",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in Australia 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  },
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "Germany",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "DE",
+          "countryName": "Germany"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "Germany",
+        "relevanceScore": 90,
+        "sourceValue": "DE",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in Germany 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  },
+  {
+    "component": "my-sandbox-app",
+    "componentPrimaryName": "Holiday Calendar",
+    "templateID": 804401,
+    "entities": [
+      {
+        "word": "France",
+        "wgID": 104401,
+        "wgName": "COUNTRY",
+        "templateID": 804401,
+        "entityInfo": {
+          "countryCode": "FR",
+          "countryName": "France"
+        },
+        "componentName": "my-sandbox-app",
+        "entityType": "COUNTRY",
+        "sourceID": "word",
+        "description": "country",
+        "priority": 5,
+        "isEnabled": 1,
+        "keywordRequired": 0,
+        "primaryText": "France",
+        "relevanceScore": 90,
+        "sourceValue": "FR",
+        "index": 0,
+        "primaryID": "word"
+      }
+    ],
+    "query": "Public holidays in France 2026",
+    "componentEnabled": true,
+    "keyword": [
+      "holiday",
+      "holidays",
+      "public holiday",
+      "public holidays"
+    ],
+    "disambiguationType": 1,
+    "time": "2026-08-24T07:00:00.000Z",
+    "quickView": 3,
+    "queryRegex": "(holiday|holidays|public holiday|public holidays)",
+    "componentType": "internal"
+  }
+]
